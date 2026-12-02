@@ -1,121 +1,54 @@
 <div align="center">
-
-```
-████████████████████████████████████████████████████████
-▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-```
-
-# S A N T O S &nbsp; D E &nbsp; C A R T I E R
-
-<sub>`░▒▓█` &nbsp; developer · designer · tinkerer &nbsp; `█▓▒░`</sub>
-
-```
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
-▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-████████████████████████████████████████████████████████
-```
-
-![status](https://img.shields.io/badge/STATUS-ONLINE-000000?style=flat-square&labelColor=1a1a1a&color=8a8a8a)
-![location](https://img.shields.io/badge/LOCATION-BRASIL-000000?style=flat-square&labelColor=1a1a1a&color=8a8a8a)
-![focus](https://img.shields.io/badge/FOCUS-BUILDING-000000?style=flat-square&labelColor=1a1a1a&color=8a8a8a)
-
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F1F1F1&center=true&vCenter=true&random=false&width=524&lines=%E2%8A%B9+Welcome+to+my+profile!+%CB%99%E1%B5%95%CB%99+%E2%8A%B9+" alt="Typing SVG">
+  </a>
 </div>
 
-<br>
+#
 
-```
-┌──────────────────────────────────────────────────────┐
-│ ▓▒░  SOBRE                                           │
-└──────────────────────────────────────────────────────┘
-```
+Me chamo Guilherme Lapenda, tenho 19 anos e moro em Recife - PE. Atualmente estou no primeiro período do curso de Ciência da Computação. Sou apaixonado por tecnologia, curioso sobre desenvolvimento web e lógica de programação e espero poder compartilhar meu desenvolvimento profissional através desse perfil.
+ 
+#
 
-Olá. Eu construo coisas com código, ruído e pouca cor.
-Gosto de interfaces secas, grids visíveis e de imagens que parecem ter sido impressas em 1-bit.
+<img align="right" alt="" height="900px" src="./src/study.gif">
 
-```diff
-+ crio interfaces e ferramentas
-+ curto minimalismo e estética retrô
-- sem firula, sem gradiente suave
-```
+<h3 align="left">Connect with me!</h3>
 
-<br>
+[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](mailto:jgbgla@cesar.school)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.linkedin.com/in/guilherme-lapenda/)
 
-```
-┌──────────────────────────────────────────────────────┐
-│ ▓▒░  STACK                                           │
-└──────────────────────────────────────────────────────┘
-```
 
-<div align="center">
+<h3 align="left">My Stack ~</h3>
 
-![js](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=a0a0a0)
-![ts](https://img.shields.io/badge/TypeScript-1a1a1a?style=for-the-badge&logo=typescript&logoColor=a0a0a0)
-![react](https://img.shields.io/badge/React-333333?style=for-the-badge&logo=react&logoColor=c0c0c0)
-![node](https://img.shields.io/badge/Node.js-4d4d4d?style=for-the-badge&logo=nodedotjs&logoColor=e0e0e0)
-![python](https://img.shields.io/badge/Python-666666?style=for-the-badge&logo=python&logoColor=f0f0f0)
-![git](https://img.shields.io/badge/Git-808080?style=for-the-badge&logo=git&logoColor=ffffff)
+### Linguagens de Programação :keyboard:
 
-</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-<br>
+### Desenvolvimento Web :globe_with_meridians:
 
-```
-┌──────────────────────────────────────────────────────┐
-│ ▓▒░  PROJETOS                                        │
-└──────────────────────────────────────────────────────┘
-```
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-```
- 01  ████████░░  projeto-um        ·  descrição curta aqui
- 02  ██████▓▒░░  projeto-dois      ·  descrição curta aqui
- 03  ████▓▓▒░░░  projeto-tres      ·  descrição curta aqui
- 04  ██▓▒░░░░░░  projeto-quatro    ·  em construção
-```
+<br/>
+<br/>
 
-<br>
+<h3 align="left">GitHub Stats</h3>
 
-```
-┌──────────────────────────────────────────────────────┐
-│ ▓▒░  STATS                                           │
-└──────────────────────────────────────────────────────┘
-```
+<p>
+  <img 
+    align="left" 
+    alt="GitHub Stats" 
+    height="200" 
+    style="padding-right: 10px;" 
+    src="https://github-readme-stats-two-omega-43.vercel.app/api?username=santosdecartier&show_icons=true&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
+  />
 
-<div align="center">
+<img 
+      align="left" 
+      alt="GitHub Stats" 
+      height="200" 
+      src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=santosdecartier&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff" 
+  />
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=santosdecartier&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=bfbfbf&text_color=8a8a8a&icon_color=bfbfbf&ring_color=bfbfbf" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santosdecartier&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=bfbfbf&text_color=8a8a8a" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=santosdecartier&hide_border=true&background=0d0d0d&ring=bfbfbf&fire=bfbfbf&currStreakNum=bfbfbf&currStreakLabel=8a8a8a&sideNums=bfbfbf&sideLabels=8a8a8a&dates=595959" />
-
-</div>
-
-<br>
-
-```
-┌──────────────────────────────────────────────────────┐
-│ ▓▒░  CONTATO                                         │
-└──────────────────────────────────────────────────────┘
-```
-
-<div align="center">
-
-[![instagram](https://img.shields.io/badge/INSTAGRAM-000000?style=flat-square&labelColor=1a1a1a&color=666666)](https://instagram.com/)
-[![linkedin](https://img.shields.io/badge/LINKEDIN-000000?style=flat-square&labelColor=1a1a1a&color=666666)](https://linkedin.com/in/)
-[![email](https://img.shields.io/badge/EMAIL-000000?style=flat-square&labelColor=1a1a1a&color=666666)](mailto:seu@email.com)
-
-<br>
-
-```
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░▒░
-▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒▓▒
-▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█▓█
-████████████████████████████████████████████████████████
-```
-
-<sub>end of file &nbsp;░▒▓█</sub>
-
-</div>
+</p>
